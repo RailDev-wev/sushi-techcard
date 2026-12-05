@@ -1,0 +1,2 @@
+# No external dependencies. Only the Python standard library is used
+# (tkinter, json, csv, argparse, unittest). Python 3.9+ required.

@@ -1,0 +1,11 @@
+Roll                  Cost     Price    Margin  Food cost  Can make
+-------------------------------------------------------------------
+Philadelphia         4,605    14,000     9,395      32.9%        25
+Unagi roll           4,985    16,000    11,015      31.2%         5
+Spicy tuna           3,795    13,000     9,205      29.2%        15
+California           3,045    11,000     7,955      27.7%        16
+Ebi tempura          2,215    12,000     9,785      18.5%        15
+Kappa maki             625     5,000     4,375      12.5%        50
+(amounts in ₩)
+
+Low stock: Eel (unagi) (350g)

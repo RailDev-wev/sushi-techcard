@@ -1,0 +1,97 @@
+{
+  "currency": "₩",
+  "ingredients": [
+    {"name": "Sushi rice (cooked)", "unit": "g", "price_per_unit": 4, "stock": 6000, "min_stock": 1500},
+    {"name": "Nori", "unit": "pcs", "price_per_unit": 150, "stock": 80, "min_stock": 20},
+    {"name": "Salmon", "unit": "g", "price_per_unit": 45, "stock": 1800, "min_stock": 500},
+    {"name": "Tuna", "unit": "g", "price_per_unit": 50, "stock": 900, "min_stock": 300},
+    {"name": "Eel (unagi)", "unit": "g", "price_per_unit": 60, "stock": 350, "min_stock": 400},
+    {"name": "Crab sticks", "unit": "g", "price_per_unit": 15, "stock": 1200, "min_stock": 300},
+    {"name": "Shrimp tempura", "unit": "pcs", "price_per_unit": 600, "stock": 30, "min_stock": 10},
+    {"name": "Cream cheese", "unit": "g", "price_per_unit": 20, "stock": 1500, "min_stock": 400},
+    {"name": "Cucumber", "unit": "g", "price_per_unit": 5, "stock": 2000, "min_stock": 500},
+    {"name": "Avocado", "unit": "g", "price_per_unit": 12, "stock": 700, "min_stock": 300},
+    {"name": "Tobiko", "unit": "g", "price_per_unit": 80, "stock": 250, "min_stock": 100},
+    {"name": "Sesame", "unit": "g", "price_per_unit": 10, "stock": 400, "min_stock": 100},
+    {"name": "Japanese mayo", "unit": "g", "price_per_unit": 8, "stock": 800, "min_stock": 200},
+    {"name": "Sriracha", "unit": "ml", "price_per_unit": 6, "stock": 400, "min_stock": 100},
+    {"name": "Unagi sauce", "unit": "ml", "price_per_unit": 10, "stock": 500, "min_stock": 150}
+  ],
+  "recipes": [
+    {
+      "name": "Philadelphia",
+      "category": "Uramaki",
+      "sale_price": 14000,
+      "pieces": 8,
+      "items": {"Sushi rice (cooked)": 120, "Nori": 0.5, "Salmon": 70, "Cream cheese": 40, "Cucumber": 20},
+      "steps": [
+        "Place half a nori sheet on the mat, shiny side down.",
+        "Spread 120 g of rice evenly, flip so nori faces up.",
+        "Add cream cheese and cucumber strips along the edge.",
+        "Roll tightly, top with thin salmon slices.",
+        "Cut into 8 pieces with a wet knife."
+      ]
+    },
+    {
+      "name": "California",
+      "category": "Uramaki",
+      "sale_price": 11000,
+      "pieces": 8,
+      "items": {"Sushi rice (cooked)": 120, "Nori": 0.5, "Crab sticks": 50, "Avocado": 30, "Cucumber": 20, "Tobiko": 15, "Japanese mayo": 10},
+      "steps": [
+        "Spread rice on half a nori sheet and cover with tobiko.",
+        "Flip, add crab mixed with mayo, avocado and cucumber.",
+        "Roll and cut into 8 pieces."
+      ]
+    },
+    {
+      "name": "Kappa maki",
+      "category": "Hosomaki",
+      "sale_price": 5000,
+      "pieces": 6,
+      "items": {"Sushi rice (cooked)": 80, "Nori": 0.5, "Cucumber": 40, "Sesame": 3},
+      "steps": [
+        "Spread rice on nori leaving 1 cm free at the top.",
+        "Place cucumber strip in the center, sprinkle sesame.",
+        "Roll and cut into 6 pieces."
+      ]
+    },
+    {
+      "name": "Spicy tuna",
+      "category": "Uramaki",
+      "sale_price": 13000,
+      "pieces": 8,
+      "items": {"Sushi rice (cooked)": 120, "Nori": 0.5, "Tuna": 60, "Japanese mayo": 10, "Sriracha": 5, "Cucumber": 20, "Sesame": 3},
+      "steps": [
+        "Chop tuna and mix with mayo and sriracha.",
+        "Rice outside, sprinkle with sesame, flip.",
+        "Add spicy tuna and cucumber, roll, cut into 8."
+      ]
+    },
+    {
+      "name": "Unagi roll",
+      "category": "Uramaki",
+      "sale_price": 16000,
+      "pieces": 8,
+      "items": {"Sushi rice (cooked)": 120, "Nori": 0.5, "Eel (unagi)": 60, "Cream cheese": 30, "Cucumber": 20, "Unagi sauce": 10, "Sesame": 3},
+      "steps": [
+        "Warm the eel slightly with a torch.",
+        "Rice outside, fill with cream cheese and cucumber.",
+        "Top with eel, roll, drizzle unagi sauce, add sesame, cut into 8."
+      ]
+    },
+    {
+      "name": "Ebi tempura",
+      "category": "Hot rolls",
+      "sale_price": 12000,
+      "pieces": 8,
+      "items": {"Sushi rice (cooked)": 120, "Nori": 0.5, "Shrimp tempura": 2, "Avocado": 25, "Japanese mayo": 10, "Unagi sauce": 8},
+      "steps": [
+        "Fry shrimp tempura just before rolling.",
+        "Rice outside, add shrimp, avocado and mayo.",
+        "Roll, cut into 8, finish with unagi sauce."
+      ]
+    }
+  ],
+  "production_log": []
+}

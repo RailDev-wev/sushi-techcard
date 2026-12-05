@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/kitchen.json
+data/*.tmp
+.venv/
+.DS_Store
+.idea/

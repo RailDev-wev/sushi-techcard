@@ -1,0 +1,26 @@
+====================================================
+              TECH CARD: Philadelphia               
+====================================================
+Category:   Uramaki
+Yield:      1 portion = 8 pcs
+
+Ingredient                  Amount            Cost
+----------------------------------------------------
+Sushi rice (cooked)          120 g           480 ₩
+Nori                       0.5 pcs            75 ₩
+Salmon                        70 g         3,150 ₩
+Cream cheese                  40 g           800 ₩
+Cucumber                      20 g           100 ₩
+----------------------------------------------------
+Cost per portion:                          4,605 ₩
+Sale price:                               14,000 ₩
+Margin:                                    9,395 ₩
+Food cost:                                  32.9 %
+
+STEPS:
+  1. Place half a nori sheet on the mat, shiny side down.
+  2. Spread 120 g of rice evenly, flip so nori faces up.
+  3. Add cream cheese and cucumber strips along the edge.
+  4. Roll tightly, top with thin salmon slices.
+  5. Cut into 8 pieces with a wet knife.
+

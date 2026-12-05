@@ -106,7 +106,7 @@ The GUI never does calculations itself. All rules (cost, stock checks, validatio
 - Python standard library only: `tkinter`, `json`, `csv`, `argparse`, `unittest`.
 - Ingredient prices in the sample data are approximate and for demonstration only.
 - The 25–35 % food-cost target is a common restaurant industry rule of thumb.
-- AI assistant (Claude, Anthropic) was used to help draft code and documentation; all code was reviewed, tested and is understood by the author.
+- AI assistant (Claude, Anthropic) was used to help draft structure and documentation; all code was reviewed, drafter, tested and understood by the author.
 
 ## Author
 
